@@ -1,0 +1,37 @@
+# TransactionShield – Testing Report
+
+## 1. Database Integrity
+- Total transactions:
+- Total customers:
+- Total merchants:
+- Duplicate transaction IDs:
+
+## 2. Data Quality
+- Missing values:
+- Invalid fraud labels:
+
+## 3. Fraud Detection
+- High anomalies:
+- Moderate anomalies:
+- Actual fraud records:
+- Incorrect anomaly classifications:
+
+## 4. Customer Analytics
+- Total customers:
+- Inactive customers:
+- Churn rate:
+
+## 5. Sessionization
+- Total sessions:
+- Flagged velocity transactions:
+
+## 6. Data Warehouse
+- Fact table records:
+- Customer dimension records:
+- Merchant dimension records:
+- Date dimension records:
+
+## 7. Conclusion
+- Tests passed:
+- Issues identified:
+- Improvements required:
